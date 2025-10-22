@@ -1,0 +1,71 @@
+{
+  "id": "training-001",
+  "title": "ClickUp Training Experience",
+  "locale": "en-US",
+  "theme": {
+    "brandColor": "#1E3A8A",
+    "accent": "#60A5FA"
+  },
+  "policies": {
+    "quiz": {
+      "maxAttempts": 2,
+      "passScore": 70
+    },
+    "animations": {
+      "videoIn": "fadeUp",
+      "quizIn": "slideUp",
+      "success": "confetti",
+      "retry": "bounce"
+    }
+  },
+  "chapters": [
+    {
+      "id": "ch-01",
+      "title": "Introduction to ClickUp & Course Overview",
+      "video": {
+        "url": "https://cdn.your-domain.com/collosyan/ch-01.mp4",
+        "type": "mp4",
+        "captions": "https://cdn.your-domain.com/captions/ch-01.vtt",
+        "poster": "https://cdn.your-domain.com/posters/ch-01.jpg"
+      },
+      "quiz": "quizzes/ch-01.json"
+    },
+    {
+      "id": "ch-02",
+      "title": "Structuring Work in ClickUp",
+      "video": {
+        "url": "https://cdn.your-domain.com/collosyan/ch-02.mp4",
+        "type": "mp4",
+        "captions": "https://cdn.your-domain.com/captions/ch-02.vtt",
+        "poster": "https://cdn.your-domain.com/posters/ch-02.jpg"
+      },
+      "quiz": "quizzes/ch-02.json"
+    },
+    {
+      "id": "ch-03",
+      "title": "Managing Tasks and Staying Organized",
+      "video": {
+        "url": "https://cdn.your-domain.com/collosyan/ch-03.mp4",
+        "type": "mp4",
+        "captions": "https://cdn.your-domain.com/captions/ch-03.vtt",
+        "poster": "https://cdn.your-domain.com/posters/ch-03.jpg"
+      },
+      "quiz": "quizzes/ch-03.json"
+    },
+    {
+      "id": "ch-04",
+      "title": "Workspace Access & Advanced Settings",
+      "video": {
+        "url": "https://cdn.your-domain.com/collosyan/ch-04.mp4",
+        "type": "mp4",
+        "captions": "https://cdn.your-domain.com/captions/ch-04.vtt",
+        "poster": "https://cdn.your-domain.com/posters/ch-04.jpg"
+      },
+      "quiz": "quizzes/ch-04.json"
+    }
+  ],
+  "completion": {
+    "mode": "all",
+    "minScoreGlobal": 70
+  }
+}

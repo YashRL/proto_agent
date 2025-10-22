@@ -1,0 +1,10 @@
+4: Workspace Access & Advanced Settings
+(2:51 - 3:27)
+By default, everything in the workspace is accessible to everyone, except for the team lead space and private spaces. Which can be restricted by making them private and explicitly sharing permissions. The workspace has various integrations and settings that can be customized to suit individual needs. 
+
+GitHub, GitLab, and Bitbucket integrations are currently turned off. Notification settings for list info, such as comments and descriptions, can be adjusted. Additionally, general settings like auto-watching tasks and editing tasks can be configured.
+
+(3:27 - 3:46)
+It's essential to note that certain functions, like time estimation and performance measuring, are not covered by these guidelines and can be used at individual discretion. Scene 8 underscore script Scene 9 underscore script
+
+(Transcribed by TurboScribe.ai. Go Unlimited to remove this message.)

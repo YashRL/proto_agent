@@ -1,0 +1,6 @@
+3: Managing Tasks and Staying Organized
+(2:07 - 2:50)
+Utilize different views in ClickUp, including List, Board, Gantt, and Workload views, to display tasks and identify potential deadline issues. By default, the workspace is set up for transparency and ease of collaboration, with everything accessible to everyone except for the team lead space and private spaces. To stay informed about changes that affect you, it's essential to receive notifications from ClickUp. 
+
+Activate at least one notification channel, such as inbox or email, and customize the settings to receive notifications for task comments. Assign e-changes and due date changes. You can also set up reminders for upcoming start and due dates to ensure you stay on track.
+

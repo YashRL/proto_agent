@@ -1,0 +1,10 @@
+2: Structuring Work in ClickUp
+(1:04 - 1:29)
+Tasks represent units of work with a clearly defined outcome or completion criterion. By following rules and recommendations for setting up tasks, such as making sure the task does not already exist and giving the task a descriptive name, teams can efficiently manage their work and collaborate with each other. When completing a task, add relevant links or documents and set the task status to closed.
+
+(1:30 - 1:45)
+The status options include open, in progress, on hold, and closed. Additional status options can be created for repetitive work phases. Templates can be used for similarly structured tasks, and recurring tasks can be set to occur at regular intervals.
+
+(1:46 - 2:06)
+Regularly checking the home screen and inbox helps to stay organized and focused on upcoming tasks. To organize your own work, regularly check the home screen and inbox for upcoming tasks and notifications. Set up your home screen with recommended widgets, such as Lineup, My Work, and Assigned Comments.
+

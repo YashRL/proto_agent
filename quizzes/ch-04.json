@@ -1,0 +1,56 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "question": "By default, who has access to everything in the workspace?",
+      "options": [
+        "Only the team lead",
+        "Everyone",
+        "Only private spaces",
+        "Only admins"
+      ],
+      "correctAnswer": "B",
+      "explanation": "All workspace items are visible to all users unless explicitly restricted."
+    },
+    {
+      "id": "q2",
+      "type": "multipleChoice",
+      "question": "Which spaces can be restricted by making them private and explicitly sharing permissions?",
+      "options": [
+        "Team lead space",
+        "Private spaces",
+        "Both team lead space and private spaces",
+        "None of the above"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Both the team lead space and private spaces can be set to private and permissions shared."
+    },
+    {
+      "id": "q3",
+      "type": "multipleChoice",
+      "question": "Which integrations are currently turned off in the workspace?",
+      "options": [
+        "GitHub, GitLab, Bitbucket",
+        "Slack, Trello, Asana",
+        "GitHub only",
+        "All integrations are on"
+      ],
+      "correctAnswer": "A",
+      "explanation": "GitHub, GitLab, and Bitbucket integrations are disabled by default."
+    },
+    {
+      "id": "q4",
+      "type": "multipleChoice",
+      "question": "What notification settings for list info can be adjusted?",
+      "options": [
+        "Comments only",
+        "Descriptions only",
+        "Both comments and descriptions",
+        "None"
+      ],
+      "correctAnswer": "C",
+      "explanation": "You can adjust notifications for both comments and descriptions on lists."
+    }
+  ]
+}

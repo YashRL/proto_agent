@@ -1,0 +1,56 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "question": "What is the primary focus of the Generative AI training course?",
+      "options": [
+        "Learning AI programming",
+        "Effective collaboration using ClickUp",
+        "Advanced data analysis",
+        "Marketing strategies"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The course is designed to teach participants how to collaborate effectively using ClickUp as a project management tool."
+    },
+    {
+      "id": "q2",
+      "type": "multipleChoice",
+      "question": "Which tool is emphasized as the project management platform in the course?",
+      "options": [
+        "Trello",
+        "Asana",
+        "ClickUp",
+        "Monday.com"
+      ],
+      "correctAnswer": "C",
+      "explanation": "ClickUp is highlighted as the main tool for structuring, managing, and tracking projects throughout the training."
+    },
+    {
+      "id": "q3",
+      "type": "multipleChoice",
+      "question": "Which of the following practices is highlighted for efficient collaboration?",
+      "options": [
+        "Random task assignment",
+        "Standard repetitive tasks",
+        "Ignoring comments",
+        "Avoiding documentation"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Standard repetitive tasks are essential for efficient collaboration, helping teams stay organized and consistent."
+    },
+    {
+      "id": "q4",
+      "type": "multipleChoice",
+      "question": "According to the course overview, what is a benefit of using ClickUp for teams?",
+      "options": [
+        "It eliminates the need for meetings",
+        "It allows standardized work management",
+        "It replaces all communication tools",
+        "It automatically writes code"
+      ],
+      "correctAnswer": "B",
+      "explanation": "ClickUp enables teams to manage work in a standardized way, improving structure, tracking, and collaboration."
+    }
+  ]
+}

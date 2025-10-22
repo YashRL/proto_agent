@@ -1,0 +1,56 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "question": "Which ClickUp view is best for visualizing task dependencies over time?",
+      "options": [
+        "A. List",
+        "B. Board",
+        "C. Gantt",
+        "D. Workload"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The Gantt view displays tasks on a timeline and clearly shows dependencies, making it ideal for spotting scheduling conflicts."
+    },
+    {
+      "id": "q2",
+      "type": "multipleChoice",
+      "question": "Which ClickUp view helps you see workload distribution across team members?",
+      "options": [
+        "A. List",
+        "B. Board",
+        "C. Gantt",
+        "D. Workload"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The Workload view aggregates tasks by assignee and shows how much work each team member has, allowing you to balance capacity."
+    },
+    {
+      "id": "q3",
+      "type": "multipleChoice",
+      "question": "Which two views should you use together to spot potential deadline conflicts early?",
+      "options": [
+        "A. List and Board",
+        "B. Board and Gantt",
+        "C. List and Gantt",
+        "D. Workload and Gantt"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Using List for task details and Gantt for timeline helps identify tasks that may miss deadlines before they become critical."
+    },
+    {
+      "id": "q4",
+      "type": "multipleChoice",
+      "question": "Which ClickUp notification channel should you activate to receive real-time updates?",
+      "options": [
+        "A. Email",
+        "B. Slack",
+        "C. Push notifications",
+        "D. Inbox"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The Inbox aggregates all ClickUp notifications in one place, providing instant visibility of changes that affect you."
+    }
+  ]
+}

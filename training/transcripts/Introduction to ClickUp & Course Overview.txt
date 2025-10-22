@@ -1,0 +1,8 @@
+1: Introduction to ClickUp & Course Overview
+(0:00 - 0:19)
+Welcome to Generative AI, a training on effective collaboration using ClickUp. In this course, you'll learn how to manage your work and collaborate with your team in a standardized way using ClickUp as your project management tool. You'll discover how to structure, manage, and track projects, and get the most out of ClickUp's features.
+
+(0:23 - 1:03)
+Standard repetitive tasks are essential for efficient collaboration. Managing and documenting organizational practices, using comments for decision-making, and putting to-do lists into ClickUp are crucial. Additionally, harmonizing internal meetings and using ClickUp for meeting management can improve productivity. 
+
+By following these guidelines, teams can streamline their workflow and focus on high-priority tasks. Organizing work in ClickUp involves using folders, lists, and tasks to structure projects and fields of work. Folders represent projects or overarching fields of work, while lists break down work into phases or standard fields of work.

@@ -1,0 +1,56 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multipleChoice",
+      "question": "Which of the following is a recommended practice when creating a new task in ClickUp?",
+      "options": [
+        "Ensure the task does not already exist",
+        "Give the task a descriptive name",
+        "Both A and B",
+        "None of the above"
+      ],
+      "correctAnswer": "Both A and B",
+      "explanation": "Creating a new task requires checking that the task doesn\u2019t already exist and giving it a clear, descriptive name to avoid duplication and improve clarity."
+    },
+    {
+      "id": "q2",
+      "type": "multipleChoice",
+      "question": "When a task is finished, what status should it be set to?",
+      "options": [
+        "Open",
+        "In Progress",
+        "On Hold",
+        "Closed"
+      ],
+      "correctAnswer": "Closed",
+      "explanation": "A completed task is marked as \"Closed\" to indicate it has been finished and no further work is required."
+    },
+    {
+      "id": "q3",
+      "type": "multipleChoice",
+      "question": "What should you add to a task when you complete it?",
+      "options": [
+        "Relevant links or documents",
+        "A comment",
+        "A tag",
+        "All of the above"
+      ],
+      "correctAnswer": "Relevant links or documents",
+      "explanation": "The guidelines specify adding relevant links or documents to a task upon completion to provide context and reference for future use."
+    },
+    {
+      "id": "q4",
+      "type": "multipleChoice",
+      "question": "What is true about the status options in ClickUp?",
+      "options": [
+        "They can only be Open, In Progress, On Hold, and Closed",
+        "They can be customized to fit workflow needs",
+        "They are fixed and cannot be changed",
+        "They are optional and can be ignored"
+      ],
+      "correctAnswer": "They can be customized to fit workflow needs",
+      "explanation": "ClickUp allows users to create additional status options for repetitive work phases, making the status system flexible."
+    }
+  ]
+}
